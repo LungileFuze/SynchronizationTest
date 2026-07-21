@@ -1,0 +1,26 @@
+﻿@model IEnumerable<FleetManagement.Models.Student>
+
+<h2>Students from HR Database</h2>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Student Number</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Gender</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @foreach (var student in Model)
+        {
+            <tr>
+                <td>@student.StudentNumber</td>
+                <td>@student.FirstName @student.LastName</td>
+                <td>@student.Email</td>
+                <td>@student.Gender</td>
+            </tr>
+        }
+    </tbody>
+</table>
